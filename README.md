@@ -1,137 +1,221 @@
-# WhatsApp Automation Tool - BK BR4ND
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=25&duration=4000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=TAYYAB+HELL-MD;CREATED+BY+TAYYAB+EXPLOITS;A+MULTI+DEVICE+WHATSAPP+BOT;UNLIMITED+USAGE" alt="Animated Typing SVG" />
+</p>
 
-Professional WhatsApp Automation Tool with improved two-stage dashboard.
 
-## Features
 
-### Stage 1: Mobile Pairing (Initial Screen)
-- Clean, minimal dashboard showing only:
-  - Mobile number input field
-  - "GENERATE PAIR CODE" button
-  - Live console for logs
+![Bot Image](https://raw.githubusercontent.com/TAYYAB-Exploits/TAYYAB-HellBot/main/media/HELL.jpg)
 
-### Stage 2: Messaging (After Device Linking)
-- Message type selector: Single or Multiple numbers
-- **Single Number Mode**: Send to one number with custom speed
-- **Multiple Numbers Mode**: Add multiple numbers and send bulk messages
-- File upload for messages
-- Live progress tracking
-- Connection status display
-- Logout option
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
 
-## Installation
+Welcome to **TAYYAB HELL-BOT**, a powerful WhatsApp Termux bot developed by **Tayyab Exploits**. 🚀  
+This bot is fully tested on Termux, Linux (Kali, Ubuntu), Panels, and other terminal environments.  
 
-### Prerequisites
-- Node.js 16+ 
-- npm or yarn
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
 
-### Setup
+## 🌟 About TAYYAB HELL-BOT
 
-1. **Install Dependencies**
-   ```bash
-   npm install
-   ```
+TAYYAB HELL-BOT is a fully loaded WhatsApp bot offering **222+ commands** for automation, media handling, fun utilities, group management, and more.  
+Whether you want **auto typing, media download, group management**, or just **fun text games**, this bot has it all.  
 
-2. **Configure Environment**
-   - Edit `.env` file if needed (default PORT: 22019)
+**Perfect for**: Termux users, Linux enthusiasts, developers, and bot lovers who want a full-featured WhatsApp bot.  
 
-3. **Start Server**
-   ```bash
-   npm start
-   ```
-   
-   Or for development with auto-reload:
-   ```bash
-   npm run dev
-   ```
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
 
-4. **Access Application**
-   - Open browser: `http://localhost:22019`
+## 📦 Features
 
-## Usage
+- Fully tested on **Termux, Linux, and Panels**.  
+- **222+ commands** for groups, media, fun, utilities, AI, and more.  
+- **Auto-typing** simulation.  
+- Media folder support for images, stickers, and icons.  
+- Fully customizable and modular.  
 
-### Step 1: Initial Screen - Mobile Pairing
-1. You will see only the mobile number input field
-2. Enter your WhatsApp mobile number (e.g., 923052062145)
-3. Click "GENERATE PAIR CODE"
-4. Copy the 8-digit code from the console
-5. Open WhatsApp > Settings > Linked Devices > Link with phone number
-6. Enter the pairing code
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
 
-### Step 2: After Linking - New Dashboard
-Once your device is successfully linked, the dashboard will automatically change to show:
-- **SELECT MESSAGE TYPE** section with two options:
-  - 📱 SINGLE NUMBER
-  - 👥 MULTIPLE NUMBERS
+## 📹 Video Tutorials
 
-#### Single Number Mode
-- Enter victim number
-- Set speed (minimum 5 seconds)
-- Upload message file (.txt)
-- Click "START NOW"
+[![Watch Video](https://img.shields.io/badge/Watch%20Video-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/4EK99IE4lTE)
 
-#### Multiple Numbers Mode
-- Add multiple numbers one by one using the "+ ADD" button
-- Set speed (minimum 5 seconds)
-- Upload message file (.txt)
-- Click "START NOW"
+[![YouTube Channel](https://img.shields.io/badge/YouTube-Tayyab%20ExploitZ-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@TayyabExploitZ)
 
-### Step 3: Monitor Progress
-- Watch live console for real-time updates
-- View statistics: Rounds, Sent, Failed
-- Click "STOP SENDING" to halt the process
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
 
-## File Format
+## 🚀 Installation Guide (Termux)
 
-### Message File (.txt)
-Create a `.txt` file with your message content:
-```
-Hello! This is an automated message.
-Please reply if you receive this.
+Follow these step-by-step commands to deploy the bot:
+
+### Step 1: Update & Install Required Packages
+```bash
+pkg update && pkg upgrade -y
+pkg install nodejs -y
+pkg install git -y
+pkg install ffmpeg -y
+pkg install libwebp -y
+pkg install imagemagick -y
 ```
 
-## API Endpoints
+> Tip: If prompted with "Do you want to continue? [Y/n]", type y and press Enter. ✅
 
-- `POST /api/pair` - Request pairing code
-- `POST /api/start-send` - Start sending messages
-- `POST /api/stop-send` - Stop sending messages
-- `POST /api/upload-numbers` - Upload numbers file
-- `GET /api/status` - Get connection status
-- `POST /api/logout` - Logout from WhatsApp
 
-## Important Notes
 
-- **Two-Stage Design**: Stage 1 shows only pairing; Stage 2 appears after successful linking
-- **Minimum delay**: 5 seconds between messages (anti-ban protection)
-- **Auto-cleaning**: Phone numbers are automatically formatted
-- **Session credentials**: Saved locally in `auth_info/` directory
-- **Continuous sending**: Messages continue until stopped
-- **File uploads**: Temporary files are deleted after use
+---
 
-## Troubleshooting
+Step 2: Clone Repo & Setup
+```bash
 
-### Connection Issues
-- Check console for detailed error messages
-- Re-pair if connection drops
-- Ensure WhatsApp is properly linked
 
-### Pairing Code Not Appearing
-- Wait 5-10 seconds after clicking "GENERATE PAIR CODE"
-- Check browser console for errors
-- Try with a different number
+termux-setup-storage
+```
+Step 3: Install Node Modules
+```bash
+npm install
+```
+Step 4: Clean Hidden Auth Files
+```bash
+rm -rf auth_info/*
+```
+Step 5: Run The Bot
+```bash
+npm start
+```
+✅ Bonus: Auto reload
+```bash
+node index.js
+```
 
-### Messages Not Sending
-- Verify WhatsApp is properly linked
-- Check that numbers are valid
-- Ensure message file is in `.txt` format
-- Review console logs for specific errors
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
 
-## Branding
+## 📹 Video Tutorials
 
-Powered by **BK-BR4ND**
+[![Watch Video](https://img.shields.io/badge/Watch%20Video-YouTube-red?style=for-the-badge&logo=youtube)](https://youtu.be/4EK99IE4lTE)
 
-[Join WhatsApp Channel](https://whatsapp.com/channel/0029Vb8DNqe1SWt0hRkMbD2l)
+[![YouTube Channel](https://img.shields.io/badge/YouTube-Tayyab%20ExploitZ-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@TayyabExploitZ)
 
-## License
 
-For BK BR4ND use only.
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+## 🌐 Social Media
+
+Follow Tayyab Exploits for updates, tips, and more bots:
+
+YouTube: Tayyab ExploitZ
+
+TikTok: Tayyab ExploitZ TikTok
+
+Instagram: Tayyab ExploitZ IG
+
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+## 📂 Media Folder
+
+All images, icons, and media files are in the media/ folder.
+Example: media/HELL.jpg is used as the bot banner shown above.
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+## 📝 Menus in TAYYAB HELL-BOT
+
+Here are all menus included in the bot, with full command coverage (222+ commands):
+
+Allmenu
+Owner menu
+Group menu
+Download menu
+Auto menu
+AI menu
+GitHub menu
+Logo menu
+Tools menu
+Text menu
+Utility menu
+Exploits menu
+Photo menu
+React menu
+Game menu
+Fun menu
+Anime menu
+
+> Each menu contains multiple commands for that category. Commands are fully tested.
+
+
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+## 💻 Supported Platforms
+
+Termux (Android)
+
+Linux (Kali Linux, Ubuntu)
+
+Panel Hosting
+
+Other terminals with Node.js support
+
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+⚡ Additional Information
+
+Commands are fully modular and easy to customize.
+
+Bot can handle group management, media operations, AI commands, fun games, and more.
+
+Supports auto-reload for continuous uptime.
+
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+## 📝 Disclaimer
+
+This bot is meant for educational and testing purposes.
+
+Do not use for spam or illegal activities.
+
+Use at your own risk.
+
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+## ❤️ Support & Contributions
+
+Star ⭐ the repo if you like it.
+
+Fork and modify for your own use.
+
+Contributions via pull requests are welcome.
+
+
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+## 📄 License
+This project is licensed under the **MIT License**.  
+
+<img src="https://i.imgur.com/dBaSKWF.gif" height="90" width="100%">
+
+✨💀🔥 **Enjoy TAYYAB HELL-MD, your ultimate WhatsApp automation & fun bot!** 🌹  
+
+[![GitHub Stars](https://img.shields.io/github/stars/TAYYAB-Exploits/TAYYAB-HellBot?style=for-the-badge)](https://github.com/TAYYAB-Exploits/TAYYAB-HellBot/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/TAYYAB-Exploits/TAYYAB-HellBot?style=for-the-badge)](https://github.com/TAYYAB-Exploits/TAYYAB-HellBot/network/members)
+[![YouTube](https://img.shields.io/badge/YouTube-Tayyab%20ExploitZ-red?style=for-the-badge&logo=youtube)](https://www.youtube.com/@TayyabExploitZ)
+[![Watch Video](https://img.shields.io/badge/Watch%20Video-Deploy%20Guide-red?style=for-the-badge&logo=youtube)](https://youtu.be/4EK99IE4lTE)
+
+💫🚀 **Let the bot do the magic in your WhatsApp groups!**
+
+
+
+
+
+
+
+
+cd /sdcard/'Create Your Own'
+$create your own 
